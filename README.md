@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustodioDevOp?tab=repositories"><img src="https://img.shields.io/badge/Explora%20mis%20repositorios- ver%20proyectos-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Explora mis repositorios" /></a>
+  <a href="https://github.com/CustodioDevOp?tab=repositories"><img src="https://img.shields.io/badge/Mis%20proyectos-Explorar-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explora mis repositorios" /></a>
 </p>
 
 ---
